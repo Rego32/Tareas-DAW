@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de Input en HTML</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .campo {
+            margin-bottom: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Uso de la etiqueta input en HTML</h1>
+    <p>
+        En esta página se muestran los diferentes tipos de inputs disponibles en HTML,
+        junto con una breve descripción de su uso.
+    </p>
+
+    <form>
+
+        <!-- TEXT -->
+        <div class="campo">
+            <label>Texto:</label><br>
+            <!-- Permite ingresar texto simple -->
+            <input type="text" placeholder="Escribe tu nombre">
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="campo">
+            <label>Contraseña:</label><br>
+            <!-- Oculta los caracteres ingresados -->
+            <input type="password" placeholder="Escribe tu contraseña">
+        </div>
+
+        <!-- EMAIL -->
+        <div class="campo">
+            <label>Email:</label><br>
+            <!-- Valida que el formato sea de correo -->
+            <input type="email" placeholder="correo@ejemplo.com">
+        </div>
+
+        <!-- NUMBER -->
+        <div class="campo">
+            <label>Número:</label><br>
+            <!-- Solo permite números -->
+            <input type="number" min="1" max="100">
+        </div>
+
+        <!-- TEL -->
+        <div class="campo">
+            <label>Teléfono:</label><br>
+            <!-- Permite ingresar números telefónicos -->
+            <input type="tel" placeholder="0999999999">
+        </div>
+
+        <!-- URL -->
+        <div class="campo">
+            <label>URL:</label><br>
+            <!-- Valida direcciones web -->
+            <input type="url" placeholder="https://ejemplo.com">
+        </div>
+
+        <!-- DATE -->
+        <div class="campo">
+            <label>Fecha:</label><br>
+            <!-- Selector de fecha -->
+            <input type="date">
+        </div>
+
+        <!-- TIME -->
+        <div class="campo">
+            <label>Hora:</label><br>
+            <!-- Selector de hora -->
+            <input type="time">
+        </div>
+
+        <!-- DATETIME-LOCAL -->
+        <div class="campo">
+            <label>Fecha y hora:</label><br>
+            <!-- Permite seleccionar fecha y hora -->
+            <input type="datetime-local">
+        </div>
+
+        <!-- MONTH -->
+        <div class="campo">
+            <label>Mes:</label><br>
+            <!-- Selección de mes -->
+            <input type="month">
+        </div>
+
+        <!-- WEEK -->
+        <div class="campo">
+            <label>Semana:</label><br>
+            <!-- Selección de semana del año -->
+            <input type="week">
+        </div>
+
+        <!-- COLOR -->
+        <div class="campo">
+            <label>Color:</label><br>
+            <!-- Selector de color -->
+            <input type="color">
+        </div>
+
+        <!-- RANGE -->
+        <div class="campo">
+            <label>Rango:</label><br>
+            <!-- Barra deslizante -->
+            <input type="range" min="0" max="100">
+        </div>
+
+        <!-- CHECKBOX -->
+        <div class="campo">
+            <label>Checkbox:</label><br>
+            <!-- Permite seleccionar múltiples opciones -->
+            <input type="checkbox"> Opción 1
+            <input type="checkbox"> Opción 2
+        </div>
+
+        <!-- RADIO -->
+        <div class="campo">
+            <label>Radio:</label><br>
+            <!-- Permite seleccionar una sola opción -->
+            <input type="radio" name="genero"> Masculino
+            <input type="radio" name="genero"> Femenino
+        </div>
+
+        <!-- FILE -->
+        <div class="campo">
+            <label>Archivo:</label><br>
+            <!-- Permite subir archivos -->
+            <input type="file">
+        </div>
+
+        <!-- SEARCH -->
+        <div class="campo">
+            <label>Búsqueda:</label><br>
+            <!-- Campo optimizado para búsquedas -->
+            <input type="search" placeholder="Buscar...">
+        </div>
+
+        <!-- HIDDEN -->
+        <div class="campo">
+            <!-- Campo oculto, no visible para el usuario -->
+            <input type="hidden" value="valor_oculto">
+        </div>
+
+        <!-- BUTTON -->
+        <div class="campo">
+            <!-- Botón normal -->
+            <input type="button" value="Botón">
+        </div>
+
+        <!-- SUBMIT -->
+        <div class="campo">
+            <!-- Envía el formulario -->
+            <input type="submit" value="Enviar">
+        </div>
+
+        <!-- RESET -->
+        <div class="campo">
+            <!-- Reinicia los valores -->
+            <input type="reset" value="Limpiar">
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
